@@ -271,7 +271,7 @@ pip install streamlit pandas numpy plotly
 ### Step 4. Run the Application
 
 ```bash
-streamlit run genome_length_calculator_app.py
+streamlit run app.py
 ```
 
 The application will open in your default web browser.
@@ -438,6 +438,4 @@ Developed as part of a bioinformatics toolkit for simplifying essential microbia
 
 ## License
 
-Specify your preferred open-source license before distributing the project publicly.
-
-For example, the MIT License permits reuse, modification, and distribution subject to its license conditions.
+ MIT License 
